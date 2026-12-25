@@ -1,0 +1,41 @@
+# Local tools and downloads
+/tools/
+
+# Python and simulation
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+sim_build/
+build/
+*.vcd
+*.fst
+*.ghw
+*.log
+
+# FPGA tool work products
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.jou
+*.str
+*.bit
+*.bin
+*.mcs
+
+# Local editor, agent data, generated archives, and OS files
+.DS_Store
+Thumbs.db
+.zcode/
+/*.zip
+
+# Local IDE and vendor metadata
+.vscode/
+vivado_featurestore.json
+
+# Per-directory simulator reports
+results.xml

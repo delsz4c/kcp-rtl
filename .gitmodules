@@ -1,0 +1,3 @@
+[submodule "reference/kcp"]
+	path = reference/kcp
+	url = https://github.com/skywind3000/kcp.git
